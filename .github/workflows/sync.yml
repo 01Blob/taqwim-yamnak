@@ -1,0 +1,25 @@
+name: Sync
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "23 */6 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write, issues: write }
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HUB: https://sa-cal.netlify.app/app/hub
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          curl -fsS --retry 3 "$HUB/version" -o "$RUNNER_TEMP/v"
+          sum=$(cat "$RUNNER_TEMP/v")
+          if [ "$sum" = "$(cat .github/synced 2>/dev/null)" ]; then echo "up to date"; exit 0; fi
+          cd "$RUNNER_TEMP"
+          curl -fsS --retry 3 "$HUB/pack.tgz" -o pack.tgz
+          echo "$sum  pack.tgz" | sha256sum -c -
+          tar xzf pack.tgz
+          cd "$GITHUB_WORKSPACE"
+          bash "$RUNNER_TEMP/hub/sync.sh" "$sum"
