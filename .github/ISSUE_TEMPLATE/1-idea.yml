@@ -1,0 +1,47 @@
+name: "💡 فكرة"
+description: "اقترح ميزة جديدة أو تحسيناً"
+title: "فكرة: "
+labels: ["فكرة"]
+body:
+  - type: markdown
+    attributes:
+      value: "أهلاً بك. اكتب فكرتك بكلامك، ولا يلزمك أي خبرة تقنية. وما تكتبه هنا يراه الجميع."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "ما فكرتك؟"
+      placeholder: "مثال: أبغى أشوف موعد الاختبارات في شاشة الجوال الرئيسية"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "متى تحتاجها؟"
+      description: "موقف حقيقي يساعدنا نبنيها بالشكل الصحيح."
+      placeholder: "مثال: كل صباح قبل الدوام"
+    validations:
+      required: false
+  - type: dropdown
+    id: section
+    attributes:
+      label: "أين تراها؟"
+      options:
+        - "التقويم والمناسبات"
+        - "أوقات الصلاة والقبلة"
+        - "مواعيدي والتذكير"
+        - "الأذكار والقرآن"
+        - "قسم الصحة"
+        - "المؤقتات"
+        - "المباريات"
+        - "الشكل والألوان"
+        - "تطبيق أندرويد"
+        - "مكان آخر أو لا أعرف"
+    validations:
+      required: false
+  - type: checkboxes
+    id: check
+    attributes:
+      label: "قبل الإرسال"
+      options:
+        - label: "تصفّحت الأفكار ولم أجد مثلها. إن وجدتها أضغط 👍 عليها بدل كتابتها من جديد"
+          required: true

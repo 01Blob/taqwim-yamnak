@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "سؤال أو دردشة"
+    url: "https://discord.gg/JZs6wgag7D"
+    about: "اسألنا مباشرة في ديسكورد، بلا حساب في قت هب."
+  - name: "تحميل التطبيق وخطوات التثبيت"
+    url: "https://sa-cal.netlify.app/app/"
+    about: "الخطوات بالصور، ومعها حل «لم يتم تثبيت التطبيق»."

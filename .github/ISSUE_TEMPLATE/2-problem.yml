@@ -1,0 +1,55 @@
+name: "🐞 مشكلة"
+description: "شيء لا يعمل كما يجب"
+title: "مشكلة: "
+labels: ["مشكلة"]
+body:
+  - type: markdown
+    attributes:
+      value: "شكراً لأنك تخبرنا. ما تكتبه هنا يراه الجميع، فلا تكتب رقم جوالك ولا اسم دواء، وغطِّ بياناتك في الصور."
+  - type: textarea
+    id: what
+    attributes:
+      label: "ماذا حصل؟"
+      description: "ويمكنك إضافة صورة أو فيديو هنا."
+      placeholder: "مثال: ضغطت حفظ الموعد وما صار شيء"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "ماذا كنت تعمل قبلها؟"
+      placeholder: "مثال: فتحت مواعيدي، ضغطت إضافة، اخترت تاريخاً هجرياً، ثم حفظ"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "أين حصلت؟"
+      options:
+        - "تطبيق أندرويد"
+        - "الموقع في جوال أندرويد"
+        - "الموقع في آيفون أو آيباد"
+        - "الموقع في الكمبيوتر"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "نوع الجهاز"
+      placeholder: "مثال: سامسونج S24"
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "رقم الإصدار"
+      description: "تجده في صفحة «حول» داخل التقويم."
+    validations:
+      required: false
+  - type: checkboxes
+    id: check
+    attributes:
+      label: "قبل الإرسال"
+      options:
+        - label: "تأكدت أن الكلام والصور ما فيها بيانات خاصة"
+          required: true
