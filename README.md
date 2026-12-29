@@ -5,12 +5,14 @@
 <p align="center">التقويم الهجري والميلادي وأوقات الصلاة ومواعيدك في مكان واحد.<br>مجاني، بلا حساب وبلا إعلانات.</p>
 
 <p align="center">
-<a href="https://sa-cal.netlify.app/app/get/"><img src="images/get-android.webp" height="44" alt="حمّل تطبيق أندرويد"></a>
-<a href="https://sa-cal.netlify.app/"><img src="images/open-site.webp" height="44" alt="افتح الموقع"></a>
-<a href="https://github.com/01Blob/taqwim-yamnak/issues/new?template=1-idea.yml"><img src="images/your-idea.webp" height="44" alt="اكتب فكرتك"></a>
+<a href="https://sa-cal.netlify.app/?install"><img src="images/install.webp" height="38" alt="ثبّت التقويم من المتصفح"></a>
+<a href="https://sa-cal.netlify.app/app/get/"><img src="images/apk.webp" height="38" alt="حمّل تطبيق أندرويد"></a>
+<a href="https://github.com/01Blob/taqwim-yamnak/issues/new?template=1-idea.yml"><img src="images/idea.webp" height="38" alt="اكتب فكرتك"></a>
 </p>
 
 <p align="center"><sub>آخر إصدار: 1.2.0 · 25 ديسمبر 2026 · 6.0 م.ب · أندرويد 8 فأحدث</sub></p>
+
+<p align="center"><sub><a href="README.en.md">English</a></sub></p>
 
 <p align="center">
 <img src="images/1-calendar.webp" width="32%" alt="الشهر الهجري والميلادي في شاشة واحدة">
@@ -38,7 +40,7 @@
 ## التحميل
 
 - **أندرويد:** [حمّل الملف](https://sa-cal.netlify.app/app/get/) ثم افتحه. أول مرة يطلب جوالك إذنك، و[هذه الخطوات بالصور](https://sa-cal.netlify.app/app/).
-- **آيفون والكمبيوتر:** [افتح الموقع](https://sa-cal.netlify.app/) وأضفه إلى الشاشة الرئيسية، فيفتح كتطبيق.
+- **آيفون والكمبيوتر:** [افتح الموقع](https://sa-cal.netlify.app/?install) وتظهر لك الخطوات. في آيفون: من سفاري، زر المشاركة، ثم «إضافة إلى الشاشة الرئيسية».
 - **عندك التطبيق؟** ثبّت الجديد فوقه وبياناتك تبقى. لا تحذف القديم قبلها.
 
 التطبيق يزيد على الموقع أن منبّه الدواء والموعد يرن وهو مغلق.
@@ -89,11 +91,12 @@
 
 </details>
 
-<details><summary><b>هل أعتمد عليه في الدواء؟</b></summary>
+**هل أعتمد عليه في الدواء؟** هو للتذكير والتنظيم فقط، وليس جهازاً طبياً. اجعل معه وسيلة ثانية لدواء لا يحتمل التأخير.
 
-هو للتذكير والتنظيم فقط، وليس جهازاً طبياً. اجعل معه وسيلة ثانية لدواء لا يحتمل التأخير.
+## تطبيقاتنا الأخرى
 
-</details>
+- [**دوام AI**](https://github.com/01Blob/dawam): متى دوامك الجاي، وهل تداوم العيد؟
+- [**راصد**](https://github.com/01Blob/rasid): أي مشاريع قت هب تصعد الآن، وماذا تفعل؟
 
 ## حساباتنا
 
