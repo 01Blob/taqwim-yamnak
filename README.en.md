@@ -58,6 +58,8 @@ It helps you remember and stay organized, and it isn’t a medical device. Keep 
 ## Our other apps
 
 - [**Dawam AI**](https://github.com/01Blob/dawam/blob/main/README.en.md): When is your next shift? Do you work on Eid?
+- [**Neon Calculator**](https://github.com/01Blob/neon-calculator/blob/main/README.en.md): Discounts, VAT and installments, answered as you type
+- [**Bila Hifz**](https://github.com/01Blob/bila-hifz/blob/main/README.en.md): Message any WhatsApp number without saving it
 - [**Rasid**](https://github.com/01Blob/rasid/blob/main/README.en.md): Which GitHub projects are rising, explained in Arabic
 
 Do our apps help you? [Support us](https://creators.sa/01blob).
